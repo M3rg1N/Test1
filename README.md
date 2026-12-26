@@ -4,6 +4,12 @@
 
 **Автоматическое восстановление guest VA → host VA для BlueStacks 5 Nougat 64-bit здесь не заявлено.** Сборка BlueStacks и её внутренние таблицы трансляции не предоставлены. Один ELF-заголовок не содержит такой таблицы. Рабочий перевод реализован для явно предоставленных диапазонов конкретного сеанса; без них guest-адрес имеет состояние `UNKNOWN`, а не ноль.
 
+## Метаданные Unity IL2CPP
+
+Утилита `bs_metadata` читает стандартный `global-metadata.dat` версии 29. [Готовая утилита для Windows x64](dist/bs_metadata.exe) собрана в Release с MSVC. После локальной сборки выполните `.\build\Release\bs_metadata.exe .\global-metadata.dat Player` для поиска по имени или укажите `'*'` для вывода всех типов.
+
+Поле `record_file_offset` показывает позицию записи в файле. Для `instance_offset` нужна отдельная раскладка той же сборки. Без неё утилита выводит `unknown`. См. [описание формата, API и примеры](METADATA.md).
+
 ## Сборка
 
 Нужны Visual Studio с workload Desktop development with C++, Windows SDK и CMake 3.24+. Проверяемая среда текущей поставки описана в [VALIDATION.md](VALIDATION.md). В обычном PowerShell с `cmake` в PATH:
@@ -18,6 +24,8 @@ ctest --test-dir build -C Release --output-on-failure
 
 Готовые файлы после сборки генератором Visual Studio:
 
+- `build/Release/bs_metadata.exe` — поиск типов и полей IL2CPP.
+- `build/Release/metadata_tests.exe` — проверки на синтетических данных v29.
 - `build/Release/bs_memory.exe` — консольный пример.
 - `build/Release/memory_reader.lib` — библиотека модуля; интерфейсы в `include/`.
 - `build/Release/reader_tests.exe` — изолированные проверки на собственных буферах и собственном дочернем процессе.
