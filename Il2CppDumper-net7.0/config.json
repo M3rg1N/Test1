@@ -1,0 +1,13 @@
+{
+  "DumpMethod": true,
+  "DumpField": true,
+  "DumpProperty": true,
+  "DumpAttribute": true,
+  "DumpFieldOffset": true,
+  "DumpMethodOffset": true,
+  "DumpTypeDefIndex": true,
+  "GenerateStruct": true,
+  "PythonExecutable": "python",
+  "GenerateDummyDll": true,
+  "DummyDllAddToken": true
+}

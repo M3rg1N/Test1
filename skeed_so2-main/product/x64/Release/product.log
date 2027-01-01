@@ -1,0 +1,244 @@
+[2026-12-28 16:52:19] loader: load clicked
+[2026-12-28 16:52:19] loader: WaitForSingleObject before: timeout_ms=10000
+DllMain attach: module=00007FF9216B0000
+DllMain attach: AddVectoredExceptionHandler handler=0000022511AF08A0 last_error=0
+DllMain attach: CreateThread before
+DllMain attach: CreateThread after: thread=0000000000002FCC last_error=0
+[2026-12-28 16:52:19] loader: WaitForSingleObject after: result=0x00000000 last_error=18
+UI::Render enter: thread_id=13740
+[2026-12-28 16:52:19] loader: GetExitCodeThread before
+[2026-12-28 16:52:19] loader: GetExitCodeThread after: ok=1 exit_code=0x216B0000 last_error=18
+UI::Render CreateWindowExW after: hwnd=0000000000540948 last_error=0
+[2026-12-28 16:52:19] loader: VirtualFreeEx before
+[2026-12-28 16:52:19] loader: VirtualFreeEx after: ok=1 last_error=18
+[2026-12-28 16:52:19] loader: injected
+UI::CreateDeviceD3D D3D11CreateDeviceAndSwapChain after: hr=0x00000000
+UI::CreateRenderTarget GetBuffer after: hr=0x00000000
+UI::CreateRenderTarget CreateRenderTargetView after: hr=0x00000000
+UI::CreateRenderTarget after: target=00000225117A24A0
+UI::CreateDeviceD3D glow_shader::init before
+VEH: code=0xE06D7363 address=0x00007FF9DAF956CA thread_id=0x000035AC info0=0x0000000019930520 info1=0x000000A36512EC60
+VEH C++: thread_id=0x000035AC type=.?AV_com_error@@ throw_info=0x00007FF9D6638C20 throw_image=0x00007FF9D6410000
+VEH module: address=0x00007FF9DAF956CA thread_id=0x000035AC module=KERNELBASE.dll+0x00000000000C56CA
+UI::CreateDeviceD3D glow_shader::init after: ok=1
+UI::Render CreateDeviceD3D after: ok=1 last_error=0
+UI::Render ImGui_ImplWin32_Init after: ok=1
+UI::Render ImGui_ImplDX11_Init after: ok=1
+UI::Render ImGui init after
+UI::Render frame 1 begin
+UI::CreateRenderTarget GetBuffer after: hr=0x00000000
+UI::CreateRenderTarget CreateRenderTargetView after: hr=0x00000000
+UI::CreateRenderTarget after: target=00000225117A33A0
+UI::Render frame 1 Present after: hr=0x00000000
+UI::Render frame 2 begin
+Install hook
+Memory::Init enter: last_error=0
+MH_Initialize before
+MH_Initialize after: MH_OK (0) last_error=0
+LoadTargets before
+LoadTargets after: true last_error=0
+CreateHooks before
+MH_CreateHook(read) before
+MH_CreateHook(read) after: MH_OK (0) last_error=0
+MH_CreateHook(write) before
+MH_CreateHook(write) after: MH_OK (0) last_error=0
+MH_EnableHook before
+DetourRead first call: vm=0000022482990000 guest_phys=0x11D45D5A3 size=15
+MH_EnableHook after: MH_OK (0) last_error=18
+DetourRead orig returned 0: guest_phys=0x11D45D5A3 size=15
+CreateHooks after: true last_error=18
+m_init = true before
+m_init = true after
+Scanner::FindLibUnity: mem_ready means VM captured and read/translate functions available
+Memory::Translate first call
+Scanner: guest probe elapsed_ms=16 pages=18563 untranslated=18563 read_failed=0 elf=0 missing_cpu=0 convert_failed=297008 first_failure_rc=-31 zero_phys=0 result=0x0
+UI::Render frame 2 Present after: hr=0x00000000
+UI::Render frame 3 begin
+UI::Render frame 3 Present after: hr=0x00000000
+UI::Render frame 4 begin
+UI::Render frame 4 Present after: hr=0x00000000
+UI::Render frame 5 begin
+UI::Render frame 5 Present after: hr=0x00000000
+UI::Render frame 6 begin
+UI::Render frame 6 Present after: hr=0x00000000
+UI::Render frame 7 begin
+UI::Render frame 7 Present after: hr=0x00000000
+UI::Render frame 8 begin
+UI::Render frame 8 Present after: hr=0x00000000
+UI::Render frame 9 begin
+UI::Render frame 9 Present after: hr=0x00000000
+UI::Render frame 10 begin
+UI::Render frame 10 Present after: hr=0x00000000
+Scanner: guest probe elapsed_ms=16 pages=21388 untranslated=21388 read_failed=0 elf=0 missing_cpu=0 convert_failed=342208 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=31372 untranslated=31372 read_failed=0 elf=0 missing_cpu=0 convert_failed=501952 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=18615 untranslated=18615 read_failed=0 elf=0 missing_cpu=0 convert_failed=297840 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=21085 untranslated=21085 read_failed=0 elf=0 missing_cpu=0 convert_failed=337360 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=19963 untranslated=19963 read_failed=0 elf=0 missing_cpu=0 convert_failed=319408 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=19750 untranslated=19750 read_failed=0 elf=0 missing_cpu=0 convert_failed=316000 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=20657 untranslated=20657 read_failed=0 elf=0 missing_cpu=0 convert_failed=330512 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=26390 untranslated=26390 read_failed=0 elf=0 missing_cpu=0 convert_failed=422240 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=23565 untranslated=23565 read_failed=0 elf=0 missing_cpu=0 convert_failed=377040 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=16623 untranslated=16623 read_failed=0 elf=0 missing_cpu=0 convert_failed=265968 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=23253 untranslated=23253 read_failed=0 elf=0 missing_cpu=0 convert_failed=372048 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=28579 untranslated=28579 read_failed=0 elf=0 missing_cpu=0 convert_failed=457264 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=22674 untranslated=22674 read_failed=0 elf=0 missing_cpu=0 convert_failed=362784 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=17514 untranslated=17514 read_failed=0 elf=0 missing_cpu=0 convert_failed=280224 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=17038 untranslated=17038 read_failed=0 elf=0 missing_cpu=0 convert_failed=272608 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=20722 untranslated=20722 read_failed=0 elf=0 missing_cpu=0 convert_failed=331552 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=24358 untranslated=24358 read_failed=0 elf=0 missing_cpu=0 convert_failed=389728 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=13381 untranslated=13381 read_failed=0 elf=0 missing_cpu=0 convert_failed=214096 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=22994 untranslated=22994 read_failed=0 elf=0 missing_cpu=0 convert_failed=367904 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=23963 untranslated=23963 read_failed=0 elf=0 missing_cpu=0 convert_failed=383408 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=12605 untranslated=12605 read_failed=0 elf=0 missing_cpu=0 convert_failed=201680 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=23768 untranslated=23768 read_failed=0 elf=0 missing_cpu=0 convert_failed=380288 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=19721 untranslated=19721 read_failed=0 elf=0 missing_cpu=0 convert_failed=315536 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=20302 untranslated=20302 read_failed=0 elf=0 missing_cpu=0 convert_failed=324832 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=20408 untranslated=20408 read_failed=0 elf=0 missing_cpu=0 convert_failed=326528 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=13092 untranslated=13092 read_failed=0 elf=0 missing_cpu=0 convert_failed=209472 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=22767 untranslated=22767 read_failed=0 elf=0 missing_cpu=0 convert_failed=364272 first_failure_rc=-31 zero_phys=0 result=0x0
+Scanner: guest probe elapsed_ms=16 pages=23588 untranslated=23588 read_failed=0 elf=0 missing_cpu=0 convert_failed=377408 first_failure_rc=-31 zero_phys=0 result=0x0
+VEH: code=0x406D1388 address=0x00007FF9DAF956CA thread_id=0x00004A60
+VEH module: address=0x00007FF9DAF956CA thread_id=0x00004A60 module=KERNELBASE.dll+0x00000000000C56CA
+Scanner: guest probe elapsed_ms=16 pages=19645 untranslated=19645 read_failed=0 elf=0 missing_cpu=0 convert_failed=314320 first_failure_rc=-31 zero_phys=0 result=0x0
+VEH: code=0xE06D7363 address=0x00007FF9DAF956CA thread_id=0x00006FD8 info0=0x0000000019930520 info1=0x000000A36532EB20
+VEH C++: thread_id=0x00006FD8 type=.?AVinterprocess_exception@interprocess@boost@@ throw_info=0x00007FF7D68A1680 throw_image=0x00007FF7D4FB0000 what_base=Unknown exception
+VEH module: address=0x00007FF9DAF956CA thread_id=0x00006FD8 module=KERNELBASE.dll+0x00000000000C56CA
+VEH: code=0xE06D7363 address=0x00007FF9DAF956CA thread_id=0x0000757C info0=0x0000000019930520 info1=0x000000A365DAFA20
+VEH C++: thread_id=0x0000757C type=.?AUmsg_end@?$IgcThreadingContext@UAdapterTraits_Gen12LP@MONZA@@@MONZA@@ throw_info=0x00007FF9D13BA2D0 throw_image=0x00007FF9CFC30000
+VEH module: address=0x00007FF9DAF956CA thread_id=0x0000757C module=KERNELBASE.dll+0x00000000000C56CA
+VEH: code=0xC0000005 address=0x00007FF92E200C30 thread_id=0x000035AC info0=0x0000000000000000 info1=0x000002248299003C
+VEH module: address=0x00007FF92E200C30 thread_id=0x000035AC module=BstkVMM.DLL+0x0000000000200C30
+[2027-01-01 18:52:23] loader: load clicked
+[2027-01-01 18:52:23] loader: WaitForSingleObject before: timeout_ms=10000
+DllMain attach: module=00007FF932910000
+DllMain attach: AddVectoredExceptionHandler handler=000001FCB28DE040 last_error=0
+DllMain attach: CreateThread before
+DllMain attach: CreateThread after: thread=0000000000003524 last_error=0
+[2027-01-01 18:52:23] loader: WaitForSingleObject after: result=0x00000000 last_error=18
+UI::Render enter: thread_id=28168
+[2027-01-01 18:52:23] loader: GetExitCodeThread before
+[2027-01-01 18:52:23] loader: GetExitCodeThread after: ok=1 exit_code=0x32910000 last_error=18
+[2027-01-01 18:52:23] loader: VirtualFreeEx before
+[2027-01-01 18:52:23] loader: VirtualFreeEx after: ok=1 last_error=18
+[2027-01-01 18:52:23] loader: injected
+UI::Render CreateWindowExW after: hwnd=0000000002550568 last_error=0
+UI::CreateDeviceD3D D3D11CreateDeviceAndSwapChain after: hr=0x00000000
+UI::CreateRenderTarget GetBuffer after: hr=0x00000000
+UI::CreateRenderTarget CreateRenderTargetView after: hr=0x00000000
+UI::CreateRenderTarget after: target=000001FD8422D8E0
+UI::CreateDeviceD3D glow_shader::init before
+VEH: code=0xE06D7363 address=0x00007FF9DAF956CA thread_id=0x00006E08 info0=0x0000000019930520 info1=0x00000084D9E6E880
+VEH C++: thread_id=0x00006E08 type=.?AV_com_error@@ throw_info=0x00007FF9D6638C20 throw_image=0x00007FF9D6410000
+VEH module: address=0x00007FF9DAF956CA thread_id=0x00006E08 module=KERNELBASE.dll+0x00000000000C56CA
+UI::CreateDeviceD3D glow_shader::init after: ok=1
+UI::Render CreateDeviceD3D after: ok=1 last_error=0
+UI::Render ImGui_ImplWin32_Init after: ok=1
+UI::Render ImGui_ImplDX11_Init after: ok=1
+UI::Render ImGui init after
+UI::Render frame 1 begin
+UI::CreateRenderTarget GetBuffer after: hr=0x00000000
+UI::CreateRenderTarget CreateRenderTargetView after: hr=0x00000000
+UI::CreateRenderTarget after: target=000001FD8422D8E0
+Install hook
+Memory::Init enter: last_error=0
+MH_Initialize before
+MH_Initialize after: MH_OK (0) last_error=0
+LoadTargets before
+LoadTargets after: true last_error=0
+CreateHooks before
+MH_CreateHook(read) before
+MH_CreateHook(read) after: MH_OK (0) last_error=0
+MH_CreateHook(write) before
+MH_CreateHook(write) after: MH_OK (0) last_error=0
+MH_EnableHook before
+DetourRead first call: vm=000001FCB5DC0000 guest_phys=0x11DB615A3 size=15
+MH_EnableHook after: MH_OK (0) last_error=18
+DetourRead orig returned 0: guest_phys=0x11DB615A3 size=15
+CreateHooks after: true last_error=18
+m_init = true before
+m_init = true after
+Scanner::FindLibUnity: mem_ready means VM captured and read/translate functions available
+Scanner: guest maps pid=3954 763302d3e000-763310000000 r--p 00000000 08:11 2097214                    /data/app/com.axlebolt.standoff2-5XFmh6J-pfTv8C9gBgUGhw==/lib/arm64/libunity.so
+Scanner: guest maps pid=3954 7633ea6f4000-7633f0005000 r--p 00000000 08:11 2097214                    /data/app/com.axlebolt.standoff2-5XFmh6J-pfTv8C9gBgUGhw==/lib/arm64/libunity.so
+Scanner: guest maps pid=3954 7633f0008000-7633f6c3e000 r--p 05910000 08:11 2097214                    /data/app/com.axlebolt.standoff2-5XFmh6J-pfTv8C9gBgUGhw==/lib/arm64/libunity.so
+Scanner: guest maps pid=3954 7633f6c41000-7633f738f000 r--p 0c545000 08:11 2097214                    /data/app/com.axlebolt.standoff2-5XFmh6J-pfTv8C9gBgUGhw==/lib/arm64/libunity.so
+Scanner: guest maps pid=3954 7633f7392000-7633f79c2000 rw-p 0cc92000 08:11 2097214                    /data/app/com.axlebolt.standoff2-5XFmh6J-pfTv8C9gBgUGhw==/lib/arm64/libunity.so
+g_memory.Read(base, hdr) before
+Memory::Translate first call
+g_memory.Read(base, hdr) after
+UI::Render frame 1 Present after: hr=0x00000000
+UI::Render frame 2 begin
+UI::Render frame 2 Present after: hr=0x00000000
+UI::Render frame 3 begin
+UI::Render frame 3 Present after: hr=0x00000000
+UI::Render frame 4 begin
+UI::Render frame 4 Present after: hr=0x00000000
+UI::Render frame 5 begin
+UI::Render frame 5 Present after: hr=0x00000000
+UI::Render frame 6 begin
+UI::Render frame 6 Present after: hr=0x00000000
+UI::Render frame 7 begin
+UI::Render frame 7 Present after: hr=0x00000000
+UI::Render frame 8 begin
+UI::Render frame 8 Present after: hr=0x00000000
+UI::Render frame 9 begin
+UI::Render frame 9 Present after: hr=0x00000000
+UI::Render frame 10 begin
+UI::Render frame 10 Present after: hr=0x00000000
+Scanner: guest maps pid=3954 763302d3e000-763310000000 r--p 00000000 08:11 2097214                    /data/app/com.axlebolt.standoff2-5XFmh6J-pfTv8C9gBgUGhw==/lib/arm64/libunity.so
+Scanner: guest maps pid=3954 7633ea6f4000-7633f0005000 r--p 00000000 08:11 2097214                    /data/app/com.axlebolt.standoff2-5XFmh6J-pfTv8C9gBgUGhw==/lib/arm64/libunity.so
+Scanner: guest maps pid=3954 7633f0008000-7633f6c3e000 r--p 05910000 08:11 2097214                    /data/app/com.axlebolt.standoff2-5XFmh6J-pfTv8C9gBgUGhw==/lib/arm64/libunity.so
+Scanner: guest maps pid=3954 7633f6c41000-7633f738f000 r--p 0c545000 08:11 2097214                    /data/app/com.axlebolt.standoff2-5XFmh6J-pfTv8C9gBgUGhw==/lib/arm64/libunity.so
+Scanner: guest maps pid=3954 7633f7392000-7633f79c2000 rw-p 0cc92000 08:11 2097214                    /data/app/com.axlebolt.standoff2-5XFmh6J-pfTv8C9gBgUGhw==/lib/arm64/libunity.so
+g_memory.Read(base, hdr) before
+g_memory.Read(base, hdr) after
+g_memory.PinProcess before
+g_memory.PinProcess after
+Find ClientWorld
+UI::CreateRenderTarget GetBuffer after: hr=0x00000000
+UI::CreateRenderTarget CreateRenderTargetView after: hr=0x00000000
+UI::CreateRenderTarget after: target=000001FD8422EDE0
+VEH: code=0x406D1388 address=0x00007FF9DAF956CA thread_id=0x00006D5C
+VEH module: address=0x00007FF9DAF956CA thread_id=0x00006D5C module=KERNELBASE.dll+0x00000000000C56CA
+UI::CreateRenderTarget GetBuffer after: hr=0x00000000
+UI::CreateRenderTarget CreateRenderTargetView after: hr=0x00000000
+UI::CreateRenderTarget after: target=000001FCAA63ADA0
+[2027-01-01 18:52:49] loader: load clicked
+[2027-01-01 18:52:49] loader: already injected
+[2027-01-01 18:52:50] loader: load clicked
+[2027-01-01 18:52:50] loader: already injected
+UI::CreateRenderTarget GetBuffer after: hr=0x00000000
+UI::CreateRenderTarget CreateRenderTargetView after: hr=0x00000000
+UI::CreateRenderTarget after: target=000001FD8422EAE0
+UI::CreateRenderTarget GetBuffer after: hr=0x00000000
+UI::CreateRenderTarget CreateRenderTargetView after: hr=0x00000000
+UI::CreateRenderTarget after: target=000001FD8422EAE0
+VEH: code=0x406D1388 address=0x00007FF9DAF956CA thread_id=0x00007468
+VEH module: address=0x00007FF9DAF956CA thread_id=0x00007468 module=KERNELBASE.dll+0x00000000000C56CA
+UI::CreateRenderTarget GetBuffer after: hr=0x00000000
+UI::CreateRenderTarget CreateRenderTargetView after: hr=0x00000000
+UI::CreateRenderTarget after: target=000001FD8422D460
+UI::CreateRenderTarget GetBuffer after: hr=0x00000000
+UI::CreateRenderTarget CreateRenderTargetView after: hr=0x00000000
+UI::CreateRenderTarget after: target=000001FD8422DD60
+VEH: code=0x406D1388 address=0x00007FF9DAF956CA thread_id=0x00004BC0
+VEH module: address=0x00007FF9DAF956CA thread_id=0x00004BC0 module=KERNELBASE.dll+0x00000000000C56CA
+VEH: code=0x406D1388 address=0x00007FF9DAF956CA thread_id=0x000031C8
+VEH module: address=0x00007FF9DAF956CA thread_id=0x000031C8 module=KERNELBASE.dll+0x00000000000C56CA
+VEH: code=0xE06D7363 address=0x00007FF9DAF956CA thread_id=0x00009264 info0=0x0000000019930520 info1=0x00000084DB10EAE0
+VEH C++: thread_id=0x00009264 type=.?AVinterprocess_exception@interprocess@boost@@ throw_info=0x00007FF76A191680 throw_image=0x00007FF7688A0000 what_base=Unknown exception
+VEH module: address=0x00007FF9DAF956CA thread_id=0x00009264 module=KERNELBASE.dll+0x00000000000C56CA
+VEH: code=0xE06D7363 address=0x00007FF9DAF956CA thread_id=0x000020E0 info0=0x0000000019930520 info1=0x00000084DAEFFD70
+VEH C++: thread_id=0x000020E0 type=.?AUmsg_end@?$IgcThreadingContext@UAdapterTraits_Gen12LP@MONZA@@@MONZA@@ throw_info=0x00007FF9D13BA2D0 throw_image=0x00007FF9CFC30000
+VEH module: address=0x00007FF9DAF956CA thread_id=0x000020E0 module=KERNELBASE.dll+0x00000000000C56CA
+VEH: code=0xE06D7363 address=0x00007FF9DAF956CA thread_id=0x00006E08 info0=0x0000000019930520 info1=0x00000084D9E68F10
+VEH C++: thread_id=0x00006E08 type=.?AVXmlError@xml@@ throw_info=0x00007FF8BBD78D98 throw_image=0x00007FF8BB7C0000 what_base=Unknown exception
+VEH module: address=0x00007FF9DAF956CA thread_id=0x00006E08 module=KERNELBASE.dll+0x00000000000C56CA
+VEH: code=0xE06D7363 address=0x00007FF9DAF956CA thread_id=0x00008090 info0=0x0000000019930520 info1=0x00000084D510FAE0
+VEH C++: thread_id=0x00008090 type=.?AUmsg_end@?$IgcThreadingContext@UAdapterTraits_Gen12LP@MONZA@@@MONZA@@ throw_info=0x00007FF9D13BA2D0 throw_image=0x00007FF9CFC30000
+VEH module: address=0x00007FF9DAF956CA thread_id=0x00008090 module=KERNELBASE.dll+0x00000000000C56CA
+VEH: code=0xE06D7363 address=0x00007FF9DAF956CA thread_id=0x000006D0 info0=0x0000000019930520 info1=0x00000084D9D5F9F0
+VEH C++: thread_id=0x000006D0 type=.?AUmsg_end@?$IgcThreadingContext@UAdapterTraits_Gen12LP@MONZA@@@MONZA@@ throw_info=0x00007FF9D13BA2D0 throw_image=0x00007FF9CFC30000
+VEH module: address=0x00007FF9DAF956CA thread_id=0x000006D0 module=KERNELBASE.dll+0x00000000000C56CA
+DllMain detach: TerminateThread before: thread=0000000000003524 process_exit=1
+DllMain detach: TerminateThread after: ok=1 last_error=0

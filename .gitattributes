@@ -1,0 +1,4 @@
+Il2CppDumper-net7.0/dump/script.json filter=lfs diff=lfs merge=lfs -text
+Il2CppDumper-net7.0/dump/il2cpp.h filter=lfs diff=lfs merge=lfs -text
+Il2CppDumper-net7.0/dump/.metadata/libunity.so filter=lfs diff=lfs merge=lfs -text
+libunity.so filter=lfs diff=lfs merge=lfs -text

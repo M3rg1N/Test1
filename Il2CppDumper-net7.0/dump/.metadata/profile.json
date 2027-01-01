@@ -1,0 +1,739 @@
+{
+ "metadata_va": 29747584,
+ "header_size": 380,
+ "records": {
+  "string_literal_offsets": {
+   "offset": 23228364,
+   "offset_field": 52,
+   "size": 122404,
+   "stride": 4,
+   "count": 30601,
+   "fields": {},
+   "count_value": 30601
+  },
+  "type_definitions": {
+   "offset": 16526844,
+   "offset_field": 300,
+   "size": 2998084,
+   "stride": 82,
+   "count": 36562,
+   "fields": {
+    "token": [
+     4,
+     4
+    ],
+    "byval_type": [
+     32,
+     4
+    ],
+    "name": [
+     70,
+     4
+    ],
+    "namespace": [
+     46,
+     4
+    ],
+    "bitfield": [
+     12,
+     4
+    ],
+    "parent": [
+     8,
+     4
+    ],
+    "declaring_type": [
+     28,
+     4
+    ],
+    "flags": [
+     24,
+     4
+    ],
+    "generic_container": [
+     56,
+     2
+    ],
+    "methods_start": [
+     50,
+     4
+    ],
+    "methods_count": [
+     20,
+     2
+    ],
+    "properties_start": [
+     58,
+     4
+    ],
+    "properties_count": [
+     36,
+     2
+    ],
+    "nested_types_start": [
+     76,
+     4
+    ],
+    "nested_types_count": [
+     62,
+     2
+    ],
+    "interface_offsets_start": [
+     64,
+     4
+    ],
+    "interface_offsets_count": [
+     68,
+     2
+    ],
+    "events_start": [
+     0,
+     4
+    ],
+    "events_count": [
+     74,
+     2
+    ],
+    "fields_start": [
+     16,
+     4
+    ],
+    "fields_count": [
+     80,
+     2
+    ],
+    "vtable_methods_start": [
+     42,
+     4
+    ],
+    "vtable_methods_count": [
+     22,
+     2
+    ],
+    "interfaces_start": [
+     38,
+     4
+    ],
+    "interfaces_count": [
+     54,
+     2
+    ]
+   },
+   "count_field": 144,
+   "size_field": 156
+  },
+  "nested_types": {
+   "offset": 11158264,
+   "offset_field": 216,
+   "size": 39660,
+   "stride": 4,
+   "count": 9915,
+   "fields": {
+    "value": [
+     0,
+     4
+    ]
+   }
+  },
+  "interface_offsets": {
+   "offset": 19688732,
+   "offset_field": 188,
+   "size": 318120,
+   "stride": 8,
+   "count": 39765,
+   "fields": {
+    "type": [
+     0,
+     4
+    ],
+    "offset": [
+     4,
+     4
+    ]
+   }
+  },
+  "vtable_methods": {
+   "offset": 9569064,
+   "offset_field": 344,
+   "size": 1276740,
+   "stride": 4,
+   "count": 319185,
+   "fields": {
+    "value": [
+     0,
+     4
+    ]
+   }
+  },
+  "interfaces": {
+   "offset": 3116400,
+   "offset_field": 40,
+   "size": 95352,
+   "stride": 4,
+   "count": 23838,
+   "fields": {
+    "value": [
+     0,
+     4
+    ]
+   }
+  },
+  "images": {
+   "offset": 10845804,
+   "offset_field": 276,
+   "size": 18108,
+   "stride": 36,
+   "count": 503,
+   "fields": {
+    "name": [
+     22,
+     4
+    ],
+    "assembly_index": [
+     4,
+     4
+    ],
+    "entry_point_index": [
+     16,
+     4
+    ],
+    "exported_type_count": [
+     26,
+     4
+    ],
+    "token": [
+     0,
+     4
+    ],
+    "exported_type_start": [
+     20,
+     2
+    ],
+    "type_start": [
+     34,
+     2
+    ],
+    "type_count": [
+     8,
+     4
+    ],
+    "custom_attribute_start": [
+     12,
+     4
+    ],
+    "custom_attribute_count": [
+     30,
+     4
+    ]
+   }
+  },
+  "generic_containers": {
+   "offset": 16460572,
+   "offset_field": 72,
+   "size": 66272,
+   "stride": 16,
+   "count": 4142,
+   "fields": {
+    "is_method": [
+     12,
+     4
+    ],
+    "owner_index": [
+     4,
+     4
+    ],
+    "generic_parameter_start": [
+     8,
+     4
+    ],
+    "type_argc": [
+     0,
+     4
+    ]
+   }
+  },
+  "generic_parameters": {
+   "offset": 19534912,
+   "offset_field": 292,
+   "size": 81844,
+   "stride": 14,
+   "count": 5846,
+   "fields": {
+    "name": [
+     0,
+     4
+    ],
+    "owner_index": [
+     8,
+     2
+    ],
+    "num": [
+     4,
+     2
+    ],
+    "flags": [
+     10,
+     2
+    ],
+    "constraints_start": [
+     6,
+     2
+    ],
+    "constraints_count": [
+     12,
+     2
+    ]
+   }
+  },
+  "generic_constraints": {
+   "offset": 11135412,
+   "offset_field": 360,
+   "size": 7772,
+   "stride": 4,
+   "count": 1943,
+   "fields": {
+    "value": [
+     0,
+     4
+    ]
+   }
+  },
+  "methods": {
+   "offset": 3211752,
+   "offset_field": 28,
+   "size": 6357312,
+   "stride": 32,
+   "count": 198666,
+   "fields": {
+    "name": [
+     28,
+     4
+    ],
+    "token": [
+     10,
+     4
+    ],
+    "declaring_type": [
+     14,
+     2
+    ],
+    "generic_container": [
+     24,
+     2
+    ],
+    "return_type": [
+     6,
+     4
+    ],
+    "return_parameter_token": [
+     0,
+     4
+    ],
+    "flags": [
+     22,
+     2
+    ],
+    "iflags": [
+     26,
+     2
+    ],
+    "slot": [
+     16,
+     2
+    ],
+    "parameter_start": [
+     18,
+     4
+    ],
+    "parameter_count": [
+     4,
+     2
+    ]
+   }
+  },
+  "fields": {
+   "offset": 14061372,
+   "offset_field": 32,
+   "size": 1356084,
+   "stride": 12,
+   "count": 113007,
+   "fields": {
+    "name": [
+     4,
+     4
+    ],
+    "token": [
+     0,
+     4
+    ],
+    "type": [
+     8,
+     4
+    ]
+   }
+  },
+  "parameters": {
+   "offset": 928512,
+   "offset_field": 352,
+   "size": 2187888,
+   "stride": 12,
+   "count": 182324,
+   "fields": {
+    "name": [
+     0,
+     4
+    ],
+    "token": [
+     4,
+     4
+    ],
+    "type": [
+     8,
+     4
+    ]
+   }
+  },
+  "properties": {
+   "offset": 13229812,
+   "offset_field": 164,
+   "size": 831560,
+   "stride": 20,
+   "count": 41578,
+   "fields": {
+    "token": [
+     12,
+     4
+    ],
+    "name": [
+     4,
+     4
+    ],
+    "get": [
+     16,
+     4
+    ],
+    "set": [
+     8,
+     4
+    ],
+    "attrs": [
+     0,
+     4
+    ]
+   }
+  },
+  "events": {
+   "offset": 19524928,
+   "offset_field": 124,
+   "size": 9984,
+   "stride": 24,
+   "count": 416,
+   "fields": {
+    "name": [
+     4,
+     4
+    ],
+    "token": [
+     16,
+     4
+    ],
+    "type": [
+     8,
+     4
+    ],
+    "add": [
+     0,
+     4
+    ],
+    "remove": [
+     20,
+     4
+    ],
+    "raise": [
+     12,
+     4
+    ]
+   }
+  },
+  "field_default_values": {
+   "offset": 10863912,
+   "offset_field": 332,
+   "size": 271500,
+   "stride": 12,
+   "count": 22625,
+   "fields": {
+    "field_index": [
+     4,
+     4
+    ],
+    "type": [
+     8,
+     4
+    ],
+    "data": [
+     0,
+     4
+    ]
+   }
+  },
+  "parameter_default_values": {
+   "offset": 15525780,
+   "offset_field": 60,
+   "size": 43176,
+   "stride": 12,
+   "count": 3598,
+   "fields": {
+    "parameter_index": [
+     0,
+     4
+    ],
+    "type": [
+     8,
+     4
+    ],
+    "data": [
+     4,
+     4
+    ]
+   }
+  },
+  "attribute_data_ranges": {
+   "offset": 15597096,
+   "offset_field": 48,
+   "size": 852528,
+   "stride": 8,
+   "count": 106565,
+   "fields": {
+    "token": [
+     4,
+     4
+    ],
+    "start": [
+     0,
+     4
+    ]
+   }
+  },
+  "field_refs": {
+   "offset": 11143184,
+   "offset_field": 20,
+   "size": 15080,
+   "stride": 8,
+   "count": 1885,
+   "fields": {
+    "type": [
+     0,
+     4
+    ],
+    "field": [
+     4,
+     4
+    ]
+   }
+  }
+ },
+ "blobs": {
+  "string": {
+   "offset": 20041056,
+   "offset_field": 16,
+   "size": 2969795
+  },
+  "string_literal_data": {
+   "offset": 380,
+   "offset_field": 228,
+   "size": 928132
+  },
+  "attribute_data": {
+   "offset": 11197924,
+   "offset_field": 364,
+   "size": 1956848
+  },
+  "field_and_parameter_default_value_data": {
+   "offset": 23010852,
+   "offset_field": 100,
+   "size": 217511
+  }
+ },
+ "widths": {
+  "type_index": 4,
+  "type_definition": 2,
+  "generic_container": 2,
+  "parameter": 4
+ },
+ "counts": {
+  "types": 105467,
+  "type_definitions": 36562,
+  "generic_containers": 4142,
+  "generic_parameters": 5846,
+  "parameters": 182324,
+  "attributes": 106565
+ },
+ "il2cpp_type": {
+  "descriptor_offset": 16,
+  "data_offset": 8,
+  "bits": {
+   "type": [
+    1,
+    8
+   ]
+  },
+  "flags": {
+   "offset": 0,
+   "attrs": [
+    5,
+    16
+   ],
+   "byref": [
+    21,
+    1
+   ],
+   "valuetype": [
+    22,
+    1
+   ]
+  }
+ },
+ "unclaimed_sections": [
+  "0xc8b9d4",
+  "0xeb4070",
+  "0xed903c",
+  "0xfb0058",
+  "0x12b53f4",
+  "0x13147c4"
+ ],
+ "runtime": {
+  "metadata_registration": {
+   "types": [
+    24,
+    32
+   ],
+   "generic_insts": [
+    56,
+    4
+   ],
+   "generic_classes": [
+    8,
+    100
+   ],
+   "field_offsets": [
+    16,
+    80
+   ],
+   "type_definition_sizes": [
+    64,
+    104
+   ],
+   "method_specs": [
+    48,
+    0
+   ],
+   "generic_method_table": [
+    40,
+    96
+   ]
+  },
+  "code_registration": {
+   "codegen_modules": [
+    8,
+    32
+   ],
+   "interop": [
+    0,
+    104
+   ],
+   "invoker_pointers": [
+    80,
+    40
+   ],
+   "generic_method_pointers": [
+    16,
+    36
+   ],
+   "generic_adjustor_thunks": [
+    88,
+    null
+   ],
+   "unresolved_virtual": [
+    96,
+    44
+   ],
+   "unresolved_instance": [
+    56,
+    null
+   ],
+   "unresolved_static": [
+    64,
+    null
+   ],
+   "reverse_pinvoke": [
+    112,
+    72
+   ]
+  },
+  "codegen_module": {
+   "name": 96,
+   "method_pointer_count": 0,
+   "method_pointers": 72,
+   "invoker_indices": 104,
+   "adjustor_thunks": {
+    "count": 24,
+    "pointer": 16,
+    "layout": {
+     "method": 8,
+     "token": 0
+    }
+   },
+   "reverse_pinvoke": {
+    "count": 56,
+    "pointer": 88,
+    "layout": {
+     "method": 8,
+     "token": 16,
+     "index": 4,
+     "generic_method_index": 0
+    }
+   },
+   "rgctx_ranges": {
+    "count": 128,
+    "pointer": 120,
+    "layout": {
+     "token": 0,
+     "start": 4,
+     "length": 8
+    }
+   },
+   "rgctxs": {
+    "count": 112,
+    "pointer": 8,
+    "layout": {
+     "type": 8,
+     "data": 0
+    }
+   }
+  },
+  "generic_inst": {
+   "type_argc": 0,
+   "type_argv": 8
+  },
+  "generic_class": {
+   "type": 24,
+   "class_inst": 8
+  },
+  "method_spec": {
+   "method_definition": 4,
+   "class_inst": 0,
+   "method_inst": 8
+  },
+  "generic_method_table": {
+   "generic_method_index": 0,
+   "method_index": 4,
+   "invoker_index": 12,
+   "adjustor_thunk_index": 8,
+   "max_method_index": 250247,
+   "max_invoker_index": 35633,
+   "max_adjustor_thunk_index": 44557
+  }
+ },
+ "code_registration_va": 207181872,
+ "metadata_registration_va": 207181992
+}
